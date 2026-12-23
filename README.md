@@ -1,24 +1,13 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="breakvex" />
+  <img src="assets/hero.svg" width="100%" alt="breakvex" />
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/breakvex/uu-custom-screensaver">
-        <img src="assets/quest-uu.svg" width="100%" alt="uu-custom-screensaver" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/breakvex/paper-submission-review">
-        <img src="assets/quest-paper.svg" width="100%" alt="paper-submission-review" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/breakvex/uu-custom-screensaver"><img src="assets/quest-uu.svg" width="49.2%" alt="uu-custom-screensaver" /></a>&nbsp;<a href="https://github.com/breakvex/paper-submission-review"><img src="assets/quest-paper.svg" width="49.2%" alt="paper-submission-review" /></a>
+</p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="GitHub Telemetry" />
+  <img src="assets/stats.svg" width="100%" alt="Overview and Languages" />
 </p>
 
 <p align="center">
