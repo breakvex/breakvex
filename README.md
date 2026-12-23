@@ -24,7 +24,3 @@
 <p align="center">
   <img src="assets/skyline.svg" width="100%" alt="Activity Skyline" />
 </p>
-
-<p align="center">
-  <sub>Python · PySide6 · Win32 · PyMuPDF · Agent Skills &nbsp;·&nbsp; <a href="mailto:breakvex@gmail.com">breakvex@gmail.com</a></sub>
-</p>
